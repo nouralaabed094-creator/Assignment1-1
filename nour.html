@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>malak kabaja</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+        body { background: #f5f5f5; color: #333; }
+        
+        .page-header { display: flex; justify-content: space-between; align-items: center; background: #2c3e50; color: #fff; padding: 1rem 2rem; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .nav-menu { display: flex; gap: 1rem; list-style: none; }
+        .nav-menu a { color: #fff; text-decoration: none; }
+
+        .container { width: 90%; margin: 2rem auto; }
+        .about-section { background: #fff; padding: 1.5rem; margin-bottom: 2rem; border-radius: 6px; border-left: 5px solid #2c3e50; }
+        
+        .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+        .project-card { background: #fff; padding: 1.5rem; border-radius: 6px; border: 1px solid #ddd; text-align: center; transition: 0.3s; }
+        .project-card.featured { border: 2px solid #2c3e50; }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .project-card h3 { margin-bottom: 0.5rem; color: #2c3e50; }
+    </style>
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="logo">malak kabaja</div>
+        <ul class="nav-menu">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <section class="about-section">
+            <h2>About Me</h2>
+            <p>I am malak kabaja, a web development student. I design modern and clean websites.</p>
+        </section>
+
+        <section class="projects-grid">
+            <div class="project-card">
+                <h3>HTML</h3>
+                <p>Building clean web structures.</p>
+            </div>
+            <div class="project-card featured">
+                <h3>CSS</h3>
+                <p>Styling with flexbox and grid.</p>
+            </div>
+            <div class="project-card">
+                <h3>JS</h3>
+                <p>Adding smart interactions.</p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
